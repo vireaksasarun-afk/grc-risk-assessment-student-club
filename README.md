@@ -91,7 +91,6 @@ After treatment, **1 risk remains outside the club's risk appetite** (R-001, phi
 
 ## What I learned
 
-<!-- DRAFT: rewrite this in your own words before publishing. -->
 - **Scoring is only half of risk management.** My first version only rated risks. Adding a risk appetite and an acceptance process showed me that the real question is who decides what is acceptable, and on what evidence.
 - **Current risk is not inherent risk.** Separating what the club already does from what it plans to do made the register far more honest, and showed that most of the improvement comes from a few cheap controls.
 - **One control can fix several risks.** Mapping controls to risks showed that 2-step verification and a password vault reduce most of the Critical and High risks at once, which made prioritizing easy.
